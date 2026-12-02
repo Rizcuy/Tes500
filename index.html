@@ -105,6 +105,7 @@
                 items: [
                     { title: "Kanji TG", file: "data/KanjiTG.json", mode: "kanji", sampleSize: "all" },
                     { title: "Kanji Anzen (Keselamatan Kerja)", file: "data/kanji_anzen.json", mode: "kanji", sampleSize: 50 }, 
+                    { title: "613 Kanji (All)", file: "data/613.json", mode: " Kanji", sampleSize: "all"}, 
                     { title: "100 Kanji kata sifat dasar", file: "data/Keioshi.json", mode: "kanji", sampleSize: "all" }, 
                     { 
                         title: "Kanji Bab (Bab 1 s.d. 25)", 
@@ -133,7 +134,7 @@
         let currentIndex = 0;
         let score = 0;
         let timer;
-        let timeLeft = 10;
+        let timeLeft = 15;
         let isAnswered = false;
         let currentCategoryTitle = "";
         let currentMode = "kanji";
@@ -269,7 +270,7 @@
         function loadQuestion() {
             isAnswered = false;
             clearInterval(timer);
-            timeLeft = 30;
+            timeLeft = 15;
             document.getElementById('time-left').innerText = timeLeft;
             document.getElementById('next-btn').classList.add('hidden');
             
